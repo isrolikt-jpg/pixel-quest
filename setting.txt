@@ -1,2 +1,2 @@
- diffculty=normal
+ diffculty=hard
  
