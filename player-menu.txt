@@ -1,1 +1,1 @@
-player-menun started
+player-menun started with Start game setting and Exit buttons
